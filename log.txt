@@ -1,3 +1,0 @@
-Deployment started
-Build successful
-Deployment completed
