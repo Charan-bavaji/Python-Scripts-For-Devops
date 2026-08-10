@@ -1,0 +1,4 @@
+{
+    "servers_to_ping": ["google.com", "github.com"],
+    "apis_to_check": ["https://api.github.com", "https://api.github.com/repos/python/cpython"]
+}
